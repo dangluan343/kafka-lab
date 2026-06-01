@@ -1,0 +1,13 @@
+{
+  "name": "kafka-demo",
+  "version": "1.0.0",
+  "description": "Simple Apache Kafka Producer and Consumer demo using Node.js and KafkaJS",
+  "main": "producer.js",
+  "scripts": {
+    "producer": "node producer.js",
+    "consumer": "node consumer.js"
+  },
+  "dependencies": {
+    "kafkajs": "^2.2.4"
+  }
+}
